@@ -1,0 +1,11 @@
+ <h2>User Management</h2>
+
+    @if (users.length > 0) {
+      @for (user of users; track user.id) {
+        <div>
+          {{ user.name }} - {{ user.email }}
+        </div>
+      }
+    } @else {
+      <p>No users available</p>
+    }
